@@ -1332,8 +1332,6 @@ def halaman_prediksi() -> None:
         st.error(f"{galat}\n\nPastikan file `{MODEL_PATH.name}` berada satu folder dengan `app.py`. "
                  "File dibuat dengan menjalankan cell export model pada notebook penelitian.")
         return
-    for p in peringatan:
-        st.warning(f"Peringatan versi library saat memuat model: {p}")
 
     st.info(
         "Audio yang diunggah **tidak harus berasal dari UrbanSound8K**. Model dilatih pada klip UrbanSound8K "
