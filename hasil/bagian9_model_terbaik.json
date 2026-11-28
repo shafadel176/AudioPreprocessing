@@ -1,0 +1,7 @@
+{
+  "terbaik_macro_f1": "E3-SVM",
+  "terbaik_accuracy": "E3-SVM",
+  "paling_efisien": "E1-SVM",
+  "tercepat": "E1-KNN",
+  "toleransi_f1": 0.01
+}
