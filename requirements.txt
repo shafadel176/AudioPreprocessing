@@ -4,7 +4,7 @@
 streamlit>=1.52.0
 numpy
 pandas
-scikit-learn>=1.6.1
+scikit-learn>=1.9.1
 librosa>=0.11.0
 soundfile>=0.12.1
 joblib>=1.4.2
