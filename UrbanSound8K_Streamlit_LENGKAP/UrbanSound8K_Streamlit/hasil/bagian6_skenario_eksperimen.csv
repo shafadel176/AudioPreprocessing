@@ -1,5 +1,0 @@
-Skenario,Nama,Kelompok fitur,Jumlah fitur,Jumlah observasi
-E1,E1: MFCC,MFCC,80,8732
-E2,E2: MFCC + ZCR,MFCC + ZCR,82,8732
-E3,E3: MFCC + ZCR + RMS,MFCC + ZCR + RMS,84,8732
-E4,"E4: MFCC + ZCR + RMS + Spectral (Centroid, Bandwidth, Rolloff)",MFCC + ZCR + RMS + CENTROID + BANDWIDTH + ROLLOFF,90,8732
