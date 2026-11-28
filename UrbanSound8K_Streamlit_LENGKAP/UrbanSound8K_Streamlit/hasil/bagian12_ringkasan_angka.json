@@ -1,0 +1,443 @@
+{
+  "model_terbaik_macro_f1": "E3-SVM",
+  "metrik_model_terbaik": {
+    "accuracy": [
+      0.6797581539369575,
+      0.05335224419942534
+    ],
+    "precision_macro": [
+      0.6979389247724171,
+      0.053003755811603125
+    ],
+    "recall_macro": [
+      0.7047584890223471,
+      0.044305860114563896
+    ],
+    "f1_macro": [
+      0.6914087011210337,
+      0.05189728430649913
+    ],
+    "f1_weighted": [
+      0.66999630627934,
+      0.05862313916928203
+    ]
+  },
+  "rentang_per_algoritma": {
+    "KNN": {
+      "accuracy": [
+        0.5438406446722834,
+        0.5590131387044168
+      ],
+      "f1_macro": [
+        0.5670898918133271,
+        0.5830486324950581
+      ]
+    },
+    "SVM": {
+      "accuracy": [
+        0.6701832370876163,
+        0.6797581539369575
+      ],
+      "f1_macro": [
+        0.6816626525745876,
+        0.6914087011210337
+      ]
+    },
+    "RF": {
+      "accuracy": [
+        0.6656554789264175,
+        0.6760872106763356
+      ],
+      "f1_macro": [
+        0.6776348854383933,
+        0.6902999908738674
+      ]
+    }
+  },
+  "skenario_terbaik_per_algoritma": {
+    "KNN": [
+      "E4",
+      0.5830486324950581
+    ],
+    "SVM": [
+      "E3",
+      0.6914087011210337
+    ],
+    "RF": [
+      "E3",
+      0.6902999908738674
+    ]
+  },
+  "rata2_f1_tiga_algoritma_per_skenario": {
+    "E1": 0.6431,
+    "E2": 0.6491,
+    "E3": 0.6529,
+    "E4": 0.65
+  },
+  "pengaruh_fitur": [
+    {
+      "model": "KNN",
+      "perubahan": "E1->E2",
+      "selisih_rata2": 0.006,
+      "std": 0.009,
+      "fold_naik": 7,
+      "fold_turun": 3
+    },
+    {
+      "model": "KNN",
+      "perubahan": "E2->E3",
+      "selisih_rata2": 0.0038,
+      "std": 0.0098,
+      "fold_naik": 7,
+      "fold_turun": 3
+    },
+    {
+      "model": "KNN",
+      "perubahan": "E3->E4",
+      "selisih_rata2": 0.0061,
+      "std": 0.0162,
+      "fold_naik": 7,
+      "fold_turun": 3
+    },
+    {
+      "model": "SVM",
+      "perubahan": "E1->E2",
+      "selisih_rata2": 0.0052,
+      "std": 0.0108,
+      "fold_naik": 7,
+      "fold_turun": 3
+    },
+    {
+      "model": "SVM",
+      "perubahan": "E2->E3",
+      "selisih_rata2": 0.0045,
+      "std": 0.0134,
+      "fold_naik": 7,
+      "fold_turun": 3
+    },
+    {
+      "model": "SVM",
+      "perubahan": "E3->E4",
+      "selisih_rata2": -0.002,
+      "std": 0.0038,
+      "fold_naik": 3,
+      "fold_turun": 7
+    },
+    {
+      "model": "RF",
+      "perubahan": "E1->E2",
+      "selisih_rata2": 0.0068,
+      "std": 0.0089,
+      "fold_naik": 7,
+      "fold_turun": 3
+    },
+    {
+      "model": "RF",
+      "perubahan": "E2->E3",
+      "selisih_rata2": 0.0031,
+      "std": 0.0064,
+      "fold_naik": 6,
+      "fold_turun": 4
+    },
+    {
+      "model": "RF",
+      "perubahan": "E3->E4",
+      "selisih_rata2": -0.0127,
+      "std": 0.0128,
+      "fold_naik": 2,
+      "fold_turun": 8
+    }
+  ],
+  "paling_efisien": {
+    "terbaik_macro_f1": "E3-SVM",
+    "terbaik_accuracy": "E3-SVM",
+    "paling_efisien": "E1-SVM",
+    "tercepat": "E1-KNN",
+    "toleransi_f1": 0.01
+  },
+  "per_kelas_model_terbaik": {
+    "Air Conditioner": {
+      "precision": 0.5707,
+      "recall": 0.48,
+      "f1-score": 0.5215,
+      "support": 1000.0
+    },
+    "Car Horn": {
+      "precision": 0.7331,
+      "recall": 0.8322,
+      "f1-score": 0.7795,
+      "support": 429.0
+    },
+    "Children Playing": {
+      "precision": 0.6904,
+      "recall": 0.787,
+      "f1-score": 0.7355,
+      "support": 1000.0
+    },
+    "Dog Bark": {
+      "precision": 0.6717,
+      "recall": 0.808,
+      "f1-score": 0.7335,
+      "support": 1000.0
+    },
+    "Drilling": {
+      "precision": 0.5763,
+      "recall": 0.646,
+      "f1-score": 0.6091,
+      "support": 1000.0
+    },
+    "Engine Idling": {
+      "precision": 0.6651,
+      "recall": 0.566,
+      "f1-score": 0.6116,
+      "support": 1000.0
+    },
+    "Gun Shot": {
+      "precision": 0.9098,
+      "recall": 0.9171,
+      "f1-score": 0.9134,
+      "support": 374.0
+    },
+    "Jackhammer": {
+      "precision": 0.6086,
+      "recall": 0.468,
+      "f1-score": 0.5291,
+      "support": 1000.0
+    },
+    "Siren": {
+      "precision": 0.8577,
+      "recall": 0.7653,
+      "f1-score": 0.8089,
+      "support": 929.0
+    },
+    "Street Music": {
+      "precision": 0.6957,
+      "recall": 0.775,
+      "f1-score": 0.7332,
+      "support": 1000.0
+    },
+    "macro avg": {
+      "precision": 0.6979,
+      "recall": 0.7045,
+      "f1-score": 0.6975,
+      "support": 8732.0
+    },
+    "weighted avg": {
+      "precision": 0.6791,
+      "recall": 0.6804,
+      "f1-score": 0.6758,
+      "support": 8732.0
+    }
+  },
+  "pasangan_tertukar_top5": [
+    {
+      "pasangan": "Drilling <-> Jackhammer",
+      "i_ke_j": 129,
+      "j_ke_i": 279,
+      "total": 408,
+      "laju_tertukar": 0.204
+    },
+    {
+      "pasangan": "Air Conditioner <-> Engine Idling",
+      "i_ke_j": 125,
+      "j_ke_i": 194,
+      "total": 319,
+      "laju_tertukar": 0.1595
+    },
+    {
+      "pasangan": "Children Playing <-> Street Music",
+      "i_ke_j": 86,
+      "j_ke_i": 136,
+      "total": 222,
+      "laju_tertukar": 0.111
+    },
+    {
+      "pasangan": "Air Conditioner <-> Jackhammer",
+      "i_ke_j": 99,
+      "j_ke_i": 84,
+      "total": 183,
+      "laju_tertukar": 0.0915
+    },
+    {
+      "pasangan": "Engine Idling <-> Jackhammer",
+      "i_ke_j": 49,
+      "j_ke_i": 84,
+      "total": 133,
+      "laju_tertukar": 0.0665
+    }
+  ],
+  "spearman_kemiripan_vs_tertukar": {
+    "rho": -0.3590537815810841,
+    "p": 0.015426510703737507
+  },
+  "foreground_background": {
+    "accuracy": {
+      "Foreground": 0.7331,
+      "Background": 0.5812
+    },
+    "f1_macro": {
+      "Foreground": 0.7466,
+      "Background": 0.5257
+    },
+    "n": {
+      "Foreground": 5702,
+      "Background": 3030
+    },
+    "selisih_acc": 0.1518879948324542,
+    "ci95_bootstrap": [
+      0.07988259461683637,
+      0.2247273270733838
+    ]
+  },
+  "sensitivitas_fsid": {
+    "n_dikeluarkan": 152,
+    "acc_penuh": 0.6804,
+    "acc_bersih": 0.691,
+    "f1m_penuh": 0.6975,
+    "f1m_bersih": 0.706,
+    "terbaik_tanpa_fsid": "E3-SVM"
+  },
+  "noise": {
+    "metrik_per_fold": [
+      {
+        "model": "E3-SVM",
+        "kondisi": "Asli",
+        "accuracy": 0.6798,
+        "f1_macro": 0.6914
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "20 dB",
+        "accuracy": 0.6068,
+        "f1_macro": 0.6038
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "10 dB",
+        "accuracy": 0.4971,
+        "f1_macro": 0.4834
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "0 dB",
+        "accuracy": 0.1675,
+        "f1_macro": 0.0908
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "Asli",
+        "accuracy": 0.6761,
+        "f1_macro": 0.6903
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "20 dB",
+        "accuracy": 0.6201,
+        "f1_macro": 0.6162
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "10 dB",
+        "accuracy": 0.4436,
+        "f1_macro": 0.4334
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "0 dB",
+        "accuracy": 0.1315,
+        "f1_macro": 0.051
+      }
+    ],
+    "penurunan": [
+      {
+        "model": "E3-SVM",
+        "kondisi": "20 dB",
+        "metrik": "accuracy",
+        "selisih_rata2": -0.0729,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "20 dB",
+        "metrik": "f1_macro",
+        "selisih_rata2": -0.0876,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "10 dB",
+        "metrik": "accuracy",
+        "selisih_rata2": -0.1827,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "10 dB",
+        "metrik": "f1_macro",
+        "selisih_rata2": -0.208,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "0 dB",
+        "metrik": "accuracy",
+        "selisih_rata2": -0.5122,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-SVM",
+        "kondisi": "0 dB",
+        "metrik": "f1_macro",
+        "selisih_rata2": -0.6006,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "20 dB",
+        "metrik": "accuracy",
+        "selisih_rata2": -0.056,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "20 dB",
+        "metrik": "f1_macro",
+        "selisih_rata2": -0.0741,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "10 dB",
+        "metrik": "accuracy",
+        "selisih_rata2": -0.2325,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "10 dB",
+        "metrik": "f1_macro",
+        "selisih_rata2": -0.2569,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "0 dB",
+        "metrik": "accuracy",
+        "selisih_rata2": -0.5446,
+        "fold_turun": 10
+      },
+      {
+        "model": "E3-RF",
+        "kondisi": "0 dB",
+        "metrik": "f1_macro",
+        "selisih_rata2": -0.6393,
+        "fold_turun": 10
+      }
+    ],
+    "tebakan_satu_kelas": {
+      "accuracy": 0.11452130096197893,
+      "f1_macro": 0.02055076037813399
+    },
+    "proporsi_prediksi_drilling_0dB": 0.7780577187356849
+  }
+}

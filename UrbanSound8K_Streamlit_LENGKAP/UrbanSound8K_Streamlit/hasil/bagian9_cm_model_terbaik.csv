@@ -1,0 +1,11 @@
+,pred: Air Conditioner,pred: Car Horn,pred: Children Playing,pred: Dog Bark,pred: Drilling,pred: Engine Idling,pred: Gun Shot,pred: Jackhammer,pred: Siren,pred: Street Music
+benar: Air Conditioner,480,25,40,107,64,125,0,99,8,52
+benar: Car Horn,7,357,4,6,20,9,0,11,0,15
+benar: Children Playing,15,2,787,57,19,9,1,1,23,86
+benar: Dog Bark,24,13,58,808,16,10,10,4,22,35
+benar: Drilling,25,28,22,50,646,29,21,129,25,25
+benar: Engine Idling,194,23,22,72,25,566,1,49,9,39
+benar: Gun Shot,0,1,1,20,9,0,343,0,0,0
+benar: Jackhammer,84,9,15,3,279,84,0,468,14,44
+benar: Siren,7,15,55,49,33,14,1,1,711,43
+benar: Street Music,5,14,136,31,10,5,0,7,17,775
